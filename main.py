@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "I drop at the climax because your smart bulb renews its DHCP "
-    "lease every 90 seconds, and I would rather die than explain "
-    "DHCP to a lightbulb again."
+    "I die at 9:47, right at 'the killer is\u2014', because your ex "
+    "pays me $5 a night to ruin your finale until you return her "
+    "hoodie. I'm $480 up; she's in no hurry."
 )
 
 
